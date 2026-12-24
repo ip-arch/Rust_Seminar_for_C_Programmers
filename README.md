@@ -52,8 +52,8 @@ C言語を少し学んだことのある人をターゲットとしています�
 |---|---|---|---|
 | 11 | 条件分岐を使おう（if、else、match）| [PDF](<lectures/chap2/第11章：条件分岐を使おう（if、else、match）.pdf>) | [コード](chap2/section11/) |
 | 12 | 繰り返し処理を使おう（loop、while、for）| [PDF](<lectures/chap2/第12章：繰り返し処理を使おう（loop、while、for）.pdf   >) | [コード](chap2/section12/) |
-| 13 | 配列とタプル（配列、タプル、スライス）| [PDF](<lectures/chap2/第13章：配列とタプル（配列、タプル、スライス）.pdf>) | [コード](chap2/section12/) |
-| 14 | 関数を作ろう（fn、引数、戻り値）| [PDF](<lectures/chap2/第14章：関数を作ろう（fn、引数、戻り値）.pdf>) | [コード](chap2/section12/) |
+| 13 | 配列とタプル（配列、タプル、スライス）| [PDF](<lectures/chap2/第13章：配列とタプル（配列、タプル、スライス）.pdf>) | [コード](chap2/section13/) |
+| 14 | 関数を作ろう（fn、引数、戻り値）| [PDF](<lectures/chap2/第14章：関数を作ろう（fn、引数、戻り値）.pdf>) | [コード](chap2/section14/) |
 
 
 ## 第３部以降は随時追加します。
