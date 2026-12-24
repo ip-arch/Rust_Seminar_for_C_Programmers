@@ -48,8 +48,8 @@ C言語を少し学んだことのある人をターゲットとしています�
 | 10 | 標準入力からデータを読み込もう| [PDF](<lectures/chap2/ 第10章：標準入力からデータを読み込もう.pdf>) | [コード](chpa2/section10/) |
 
 
-| 章 | 内容 | Elecrow | 授業ノート | サンプル |
-|---|---|---|---|---|
+| 章 | 内容 |  授業ノート | サンプル |
+|---|---|---|---|
 | 11 | 条件分岐を使おう（if、else、match）| [PDF](<lectures/chap2/第11章：条件分岐を使おう（if、else、match）.pdf>) | [コード](chap2/section11/) |
 | 12 | 繰り返し処理を使おう（loop、while、for）| [PDF](<lectures/chap2/第12章：繰り返し処理を使おう（loop、while、for）.pdf   >) | [コード](chap2/section12/) |
 | 13 | 配列とタプル（配列、タプル、スライス）| [PDF](<lectures/chap2/第13章：配列とタプル（配列、タプル、スライス）.pdf>) | [コード](chap2/section12/) |
