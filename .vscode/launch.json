@@ -1,0 +1,44 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            
+            "type": "lldb",
+            "request": "launch",
+            "preLaunchTask": "Rustのコンパイルチェック",
+            "name": "開いているサンプルを実行",
+            "cargo": {
+                "args": ["build", "--manifest-path=${fileDirname}/../Cargo.toml"],
+                "cwd": "${fileDirname}/.."
+            },
+            "args": [],
+            "cwd": "${fileDirname}/.."
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "preLaunchTask": "Rustのコンパイルチェック",
+            "name": "開いているサンプルをリリース実行",
+            "cargo": {
+                "args": [
+                    "build",
+                    "--release",
+                    "--manifest-path=${fileDirname}/../Cargo.toml"
+                ],
+                "cwd": "${fileDirname}/.."
+            },
+            "args": [],
+            "cwd": "${fileDirname}/.."
+        },
+                {
+            "type": "lldb",
+            "request": "launch",
+            "name": "開いているCサンプルを実行",
+            "program": "${fileDirname}\\..\\target\\${fileBasenameNoExtension}.exe",
+            "args": [],
+            "cwd": "${fileDirname}/..",
+            "preLaunchTask": "C言語をビルド (cl.exe)"
+        }
+
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "C言語をビルド (cl.exe)",
+            "type": "shell",
+            "command": "powershell.exe",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy", "Bypass",
+                "-File", "${workspaceFolder}\\.vscode\\build_c.ps1",
+                "-SourceFile", "${file}",
+                "-OutExe", "${fileDirname}\\..\\target\\${fileBasenameNoExtension}.exe",
+                "-OutObj", "${fileDirname}\\..\\target\\${fileBasenameNoExtension}.obj"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$msCompile"]
+        },
+        {
+            "label": "Cプロジェクトを新規作成 (cnew)",
+            "type": "shell",
+            "command": "powershell.exe",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy", "Bypass",
+                "-File", "${workspaceFolder}\\.vscode\\cnew.ps1",
+                "-Name", "${input:cProjectName}"
+            ],
+            "problemMatcher": []
+        },
+        {
+    "label": "Rustのコンパイルチェック",
+    "type": "shell",
+    "command": "cargo",
+    "args": [
+        "check",
+        "--manifest-path",
+        "${fileDirname}/../Cargo.toml"
+    ],
+    "options": {
+        "cwd": "${fileDirname}/.."
+    },
+    "problemMatcher": {
+        "base": "$rustc",
+        "fileLocation": [
+            "relative",
+            "${fileDirname}/.."
+        ]
+    }
+}
+    ],
+    "inputs": [
+        {
+            "id": "cProjectName",
+            "type": "promptString",
+            "description": "作成するCプロジェクトのフォルダ名を入力してください（例: sec10_3_c）"
+        }
+    ],
+}
