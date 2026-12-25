@@ -59,7 +59,7 @@ cargo run
 | 章 | 内容 | 授業ノート | サンプル |
 |---:|---|---|---|
 | 15 | スコープを理解しよう | [PDF](<lectures/chap3/第１５章：スコープを理解しよう（変数の有効範囲）.pdf>) | [コード](chap3/section15/) |
-| 16 | 構造体を使おう | struct | |
+| 16 | 構造体を使おう（struct）| [PDF](<lectures/chap3/第１６章　構造体を使おう（struct）.pdf>) | [コード](chap3/section16/) |
 | 17 | 列挙型を使おう | enum | |
 | 18 | Option型を理解しよう | Some、None | |
 | 19 | Result型を理解しよう | Ok、Err | |
