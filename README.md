@@ -63,7 +63,7 @@ cargo run
 | 17 | 列挙型を使おう | [PDF](<lectures/chap3/第１７章　列挙型を使おう（enum）.pdf>) | [コード](chap3/section17/) |
 | 18 | Option型を理解しよう（Some、None）| [PDF](<lectures/chap3/第１８章：Option型を理解しよう（Some、None）.pdf>) | [コード](chap3/section18/) |
 | 19 | Result型を理解しよう（成功と失敗を扱う）| [PDF](<lectures/chap3/第１９章：Result型を理解しよう（成功と失敗を扱う）.pdf>) | [コード](chap3/section19/) |
-| 20 | Vecを使おう | 可変長配列 | |
+| 20 | Vecを使おう | 可変長配列 | [PDF](<lectures/chap3/第２０章　Vecを使おう（可変長配列）.pdf>) | [コード](chap3/section20/) |
 | 21 | HashMapを使おう | キーと値の管理 | |
 
 ### 第4部：所有権
