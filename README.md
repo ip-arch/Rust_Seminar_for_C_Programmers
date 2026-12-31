@@ -74,7 +74,7 @@ cargo run
 | 23 | ムーブを理解しよう  所有権の移動 | [PDF](<lectures/chap4/第２３章　ムーブを理解しよう（所有権の移動）.pdf>) | [コード](chap4/section23/) |
 | 24 | CloneとCopy（値の複製） | [PDF](<lectures/chap4/第２４章　CloneとCopy（値の複製）.pdf>) | [コード](chap4/section24/) |
 | 25 | 参照を理解しよう   &による参照 | [PDF](<lectures/chap4/第２５章　参照を理解しよう（＆による参照）.pdf>) | [コード](chap4/section25/) |
-| 26 | 可変参照を使おう   &mut || |
+| 26 | 可変参照を使おう   &mut | [PDF](<lectures/chap4/第２６章　可変参照を使おう（&mut）.pdf>) | [コード](chap4/section26/) |
 | 27 | 借用のルール   不変参照と可変参照 || |
 | 28 | スライスを使おう   文字列スライス、配列スライス || |
 | 29 | ライフタイムとは何か   参照の有効期間 || |
