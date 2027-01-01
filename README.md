@@ -87,7 +87,7 @@ cargo run
 | 31 | モジュールを使おう  mod、pub | [PDF](<lectures/chap5/第３１章　モジュールを使おう（mod、pub）.pdf>) | [コード](chap5/section31/) |
 | 32 | クレートを使おう  外部ライブラリ | [PDF](<lectures/chap5/第３２章　クレートを使おう（ライブラリと依存関係）.pdf>) | [コード](chap5/section32/) |
 | 33 | ジェネリクス  汎用的な関数と型 | [PDF](<lectures/chap5/第３３章　ジェネリクスを使おう（汎用的な関数と型）.pdf>) | [コード](chap5/section33/) |
-| 34 | トレイト  共通の振る舞い | ||
+| 34 | トレイト  共通の振る舞い | [PDF](<lectures/chap5/第３４章　トレイトを使おう（共通の振る舞い）.pdf>) | [コード](chap5/section34/) |
 | 35 | クロージャ  無名関数 | ||
 | 36 | イテレータ  map、filter、collect | ||
 | 37 | エラー処理  ?演算子、独自エラー | ||
