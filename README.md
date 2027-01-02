@@ -88,7 +88,7 @@ cargo run
 | 34 | トレイト  共通の振る舞い | [PDF](<lectures/chap5/第３４章　トレイトを使おう（共通の振る舞い）.pdf>) | [コード](chap5/section34/) |
 | 35  | 参照カウントで共有しよう  `Rc<T>`、`Arc<T>` | [PDF](<lectures/chap5/第３５章　参照カウントで共有しよう.pdf>) | [コード](chap5/section35/) |
 | 36 | クロージャ  無名関数 | [PDF](<lectures/chap5/第３６章　クロージャ（無名関数）.pdf>) | [コード](chap5/section36/) |
-| 37 | イテレータ  map、filter、collect | ||
+| 37 | イテレータ  map、filter、collect | [PDF](<lectures/chap5/第３７章　イテレータ（map、filter、collect）.pdf>) | [コード](chap5/section37/) |
 | 38 | エラー処理  ?演算子、独自エラー | ||
 | 39 | ファイル操作  ファイルの読み書き | ||
 | 40 | テスト  #[test] | ||

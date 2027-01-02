@@ -1,5 +1,8 @@
 fn make_adder(step: i32) -> impl Fn(&mut i32) -> i32 {
-    move |value| { *value = *value + step; *value }
+    move |value| {
+        *value += step;
+        *value
+    }
 }
 
 fn main() {
